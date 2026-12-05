@@ -1,7 +1,7 @@
 # WHITE: re-simulate (WHITE：重新演算)
-An enhanced fork of the game **WHITE**.
+An community enhancement for the game **WHITE**.
 
-游戏《WHITE》的增强分支。
+游戏《WHITE》的社区增强。
 
 网页版/Web version: [white-resim.miar-staff.top](https://white-resim.miar-staff.top/)
 
